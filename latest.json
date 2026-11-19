@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "3.41",
-  "apk": "https://github.com/ali0510036-arch/glass-home-update/releases/download/v3.41/GlassHome.apk",
+  "versionCode": 60,
+  "versionName": "3.42",
+  "apk": "https://raw.githubusercontent.com/ali0510036-arch/glass-home-update/main/GlassHome.apk",
   "notes": "Обновление по кнопке в настройках"
 }
